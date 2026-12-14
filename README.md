@@ -2,7 +2,7 @@
 
 Estudante de Engenharia de Software na UCSal, em Salvador, Bahia. Gosto de construir soluções simples e funcionais, com atenção aos detalhes e à experiência do usuário.
 
-**Aberto a oportunidades de estágio e freelas.**
+**Aberto a oportunidades e trabalhos temporários.**
 
 [Portfólio](https://danilx0.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/danilo-santana-4321891b1) · [Email](mailto:danilosantana584@yahoo.com.br)
 
